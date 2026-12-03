@@ -1,0 +1,14 @@
+predictor,type,pooled_oof_auroc
+Thallium,categorical,0.8000366056186746
+Chest pain type,categorical,0.7677235734944963
+Max HR,continuous,0.7558621541554237
+ST depression,continuous,0.7335852003515919
+Number of vessels fluro,categorical,0.7145293823370203
+Slope of ST,categorical,0.713866768352245
+Exercise angina,categorical,0.6973859939776228
+Sex,categorical,0.6551834052868137
+Age,continuous,0.6256648325995418
+EKG results,categorical,0.6096154460674097
+Cholesterol,continuous,0.5528760582496967
+FBS over 120,categorical,0.5088574973671315
+BP,continuous,0.4995495436600994

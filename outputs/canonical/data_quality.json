@@ -1,0 +1,48 @@
+{
+  "n_train": 630000,
+  "n_test": 270000,
+  "n_positive": 282454,
+  "n_negative": 347546,
+  "prevalence": 0.44833968253968254,
+  "missing_or_nonfinite_train": 0,
+  "missing_or_nonfinite_test": 0,
+  "duplicate_ids_train": 0,
+  "cross_file_id_overlap": 0,
+  "duplicate_full_rows_train": 0,
+  "duplicate_feature_profiles_train": 0,
+  "cross_file_feature_profile_overlap": 0,
+  "continuous_shift": {
+    "Age": {
+      "abs_smd": 0.002805758383689681,
+      "ks": 0.0021624338624338657
+    },
+    "BP": {
+      "abs_smd": 0.0038457897970071314,
+      "ks": 0.0023280423280423457
+    },
+    "Cholesterol": {
+      "abs_smd": 0.0009931004496121828,
+      "ks": 0.0013957671957672835
+    },
+    "Max HR": {
+      "abs_smd": 0.0017251654196828385,
+      "ks": 0.001736507936507925
+    },
+    "ST depression": {
+      "abs_smd": 0.002167261830038265,
+      "ks": 0.0025708994708993904
+    }
+  },
+  "categorical_tvd": {
+    "Sex": 0.001579894179894209,
+    "Chest pain type": 0.0020899470899471105,
+    "FBS over 120": 6.455026455023244e-05,
+    "EKG results": 0.001617989417989366,
+    "Exercise angina": 0.0009301587301586978,
+    "Slope of ST": 0.0030894179894179717,
+    "Number of vessels fluro": 0.002210052910052933,
+    "Thallium": 0.00031058201058203547
+  },
+  "max_abs_smd": 0.0038457897970071314,
+  "max_tvd": 0.0030894179894179717
+}
